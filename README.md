@@ -17,4 +17,3 @@ This bundle contains:
 4. Keep the generated `package.json` and `vite.config.js` unchanged.
 5. Run `npm run dev`.
 
-No database creation, deletion, or reset command is included.
